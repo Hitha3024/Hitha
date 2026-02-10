@@ -1,0 +1,11 @@
+{ 
+
+"name": "playwright-mcp", 
+
+"description": "MCP server for Playwright automation", 
+
+"tools": ["browser", "page", "locator", "assertions"], 
+
+"projectRoot": "." 
+
+} 
